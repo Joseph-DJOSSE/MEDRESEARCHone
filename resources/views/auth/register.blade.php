@@ -194,7 +194,7 @@
             <div class="mb-3">
                 <label for="name" class="form-label">Nom complet</label>
                 <input type="text" class="form-control" id="name" name="name"
-                       placeholder="Joseph DJOSSE"
+                       placeholder=""
                        value="{{ old('name') }}" required>
                 <small class="form-text">Entrez votre nom complet</small>
             </div>
@@ -203,7 +203,7 @@
             <div class="mb-3">
                 <label for="email" class="form-label">Email</label>
                 <input type="email" class="form-control" id="email" name="email"
-                       placeholder="josephdjosse@gmail.com"
+                       placeholder=""
                        value="{{ old('email') }}" required>
             </div>
 
